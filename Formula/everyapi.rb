@@ -5,21 +5,21 @@
 class Everyapi < Formula
   desc "EveryAPI CLI — Claude Code / Codex / Gemini CLI integration + MCP server"
   homepage "https://everyapi.ai"
-  version "3.45.7"
+  version "3.46.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/everyapi-ai/everyapi-ai/releases/download/v3.45.7/everyapi_darwin_amd64.tar.gz"
-      sha256 "0baf9daebf8cf30571dc1f44e9ddcb61d7fd857ec5d3c2fd30c2c37a82fa4991"
+      url "https://github.com/everyapi-ai/everyapi-ai/releases/download/v3.46.2/everyapi_darwin_amd64.tar.gz"
+      sha256 "e96f5c1b8c012c787bc963eb7e55b9e32ca857a9b732c198467d4b781f9ff2fd"
 
       define_method(:install) do
         bin.install "everyapi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/everyapi-ai/everyapi-ai/releases/download/v3.45.7/everyapi_darwin_arm64.tar.gz"
-      sha256 "1ac0152042558202d1a9bad8bd138355eb29b523d46196d0d38079203447ce0a"
+      url "https://github.com/everyapi-ai/everyapi-ai/releases/download/v3.46.2/everyapi_darwin_arm64.tar.gz"
+      sha256 "526e164f2145618e3c99cb2a75f3f48184ce546995379257c187d37c9bf3112d"
 
       define_method(:install) do
         bin.install "everyapi"
@@ -29,15 +29,15 @@ class Everyapi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/everyapi-ai/everyapi-ai/releases/download/v3.45.7/everyapi_linux_amd64.tar.gz"
-      sha256 "b20c04c1dda6c14ea32589c5ae6f164039d69ca35df2651979bcb8885a911823"
+      url "https://github.com/everyapi-ai/everyapi-ai/releases/download/v3.46.2/everyapi_linux_amd64.tar.gz"
+      sha256 "272fcbe462d517c0b9a15a33f0cee5003c06b41033d2ed18966af23295c8c96c"
       define_method(:install) do
         bin.install "everyapi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/everyapi-ai/everyapi-ai/releases/download/v3.45.7/everyapi_linux_arm64.tar.gz"
-      sha256 "9fe90331fd5d59706ee39a225a04f46f32799725694af0479c8d96d515b81f86"
+      url "https://github.com/everyapi-ai/everyapi-ai/releases/download/v3.46.2/everyapi_linux_arm64.tar.gz"
+      sha256 "061f038fec76785c34db4bf6c789ecbf6d6af7524ef062a6309a16b8c4a2a845"
       define_method(:install) do
         bin.install "everyapi"
       end
